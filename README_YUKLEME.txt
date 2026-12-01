@@ -1,15 +1,6 @@
-EROL'UN DOĞUM GÜNÜ SAYFASI
+EROL’UN DOĞUM GÜNÜ SAYFASI
 
-YÜKLEME
-1. ZIP dosyasını bilgisayarına çıkar.
-2. GitHub'da sadlymiuwu/erolun-dogum-gunu reposunu aç.
-3. Add file > Upload files seçeneğine tıkla.
-4. index.html dosyasını yükle. (Dosyanın adını index.html yap.)
-5. Commit changes ile kaydet.
-6. Repo Settings > Pages bölümüne gir.
-7. Deploy from a branch seç; Branch: main, Folder: / (root) seçip Save'e bas.
-8. Birkaç dakika sonra sayfan şu adreste yayınlanır:
-   https://sadlymiuwu.github.io/erolun-dogum-gunu/
+GitHub reposundaki index.html dosyasını bu paketteki index.html ile değiştir.
+GitHub: Add file > Upload files > index.html dosyasını sürükle > Commit changes.
 
-MÜZİK
-Sayfa açılınca kutlama ve konfeti otomatik başlar. Tarayıcıların otomatik ses kısıtlaması nedeniyle müzik için ziyaretçinin “MÜZİĞİ AÇ” düğmesine basması gerekir. Düğme Madrigal – Seni Dert Etmeler resmi YouTube kaydını açar. İnternet bağlantısı gerekir.
+Müzik artık dışarıya yönlendiren bir metin linki değil; sayfanın içinde gömülü YouTube oynatıcısı olarak açılır. Tarayıcıların otomatik ses kısıtlaması nedeniyle Erol’un “MÜZİĞİ AÇ” düğmesine bir kez basması gerekir.
